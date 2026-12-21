@@ -41,7 +41,6 @@
   <img alt="Snake animation" src="https://raw.githubusercontent.com/ummaurya2005/ummaurya2005/output/snake.svg" />
 </picture>
 
-###
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=ummaurya2005.ummaurya2005&"  />
