@@ -37,9 +37,10 @@
 ### 🐍 A Little Fun: My Github Activity Snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ummaurya2005/ummaurya2005/output/snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/ummaurya2005/ummaurya2005/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+  <img alt="Snake animation" src="https://githubusercontent.com" />
 </picture>
+
 
 
 <div align="center">
