@@ -16,11 +16,16 @@
 
 # 📊 GitHub Stats
 
-<p align="left">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ummaurya2005&show_icons=true&theme=tokyonight"/>
 
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ummaurya2005&layout=compact&theme=tokyonight"/>
+<p align="left">
+  <img height="180em"
+    src="https://github-stats-extended.vercel.app/api?username=ummaurya2005&show_icons=true&theme=tokyonight"/>
+
+  <img height="180em"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ummaurya2005&layout=compact&theme=tokyonight"/>
+    
 </p>
+
 
 <p align="left">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ummaurya2005&layout=compact&langs_count=8&theme=tokyonight"/>
